@@ -32,15 +32,18 @@ subject to Ax = b
 
 ## Citation
 
-- Di Hou, Tianyun Tang, Kim-Chuan Toh, **A low-rank augmented Lagrangian method for doubly nonnegative relaxations of mixed-binary quadratic programs,** [arXiv:2502.13849](https://arxiv.org/abs/2502.13849)
+- Di Hou, Tianyun Tang, and Kim-Chuan Toh. **A Low-Rank Augmented Lagrangian Method for Doubly Nonnegative Relaxations of Mixed-Binary Quadratic Programs**. *Operations Research*, 74(3), 1626–1647 (2026). [DOI: 10.1287/opre.2024.1137](https://doi.org/10.1287/opre.2024.1137) · [arXiv:2502.13849](https://arxiv.org/abs/2502.13849)
 
 ```bibtex
-@article{hou2025low,
-  title={A low-rank augmented Lagrangian method for doubly nonnegative relaxations of mixed-binary quadratic programs},
-  author={Hou, Di and Tang, Tianyun and Toh, Kim-Chuan},
-  journal={Operations Research},
-  year={2025},
-  publisher={INFORMS}
+@article{hou2026low,
+  author  = {Hou, Di and Tang, Tianyun and Toh, Kim-Chuan},
+  title   = {A Low-Rank Augmented Lagrangian Method for Doubly Nonnegative Relaxations of Mixed-Binary Quadratic Programs},
+  journal = {Operations Research},
+  year    = {2026},
+  volume  = {74},
+  number  = {3},
+  pages   = {1626--1647},
+  doi     = {10.1287/opre.2024.1137}
 }
 ```
 
